@@ -1,6 +1,6 @@
 # Angiris
 
-What's Project Angiris: Proof-Of-Concept of Backend(Crawler)-as-a-Service (BaaS) on Azure 
+Proof-Of-Concept of Backend(Crawler)-as-a-Service (BaaS) on Azure 
 
 ● Crawling external resources on-demand or by schedule with pre-defined logics and rules 
 
